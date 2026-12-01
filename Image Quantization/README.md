@@ -88,5 +88,3 @@ results = evaluate(img, [2, 4, 8, 16, 32, 64])
 - Add a flat graphic or logo with few solid colours, and compare how low `k` can go.
 - Compute the elbow and silhouette scores for each image and compare them with PSNR.
 - Measure real file sizes of palette PNG outputs.
-- Compare with `MiniBatchKMeans` for speed.
- 
