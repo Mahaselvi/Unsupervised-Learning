@@ -94,7 +94,7 @@ In the ward dendrogram, the last merges happen at distances of roughly 12.6, 27.
 02-hierarchical-clustering/
 ├── hierarchical_clustering.ipynb
 ├── Dendrogram_demo.png
-├── Makemoons_1.png
+├── Makemoons.png
 ├── Makemoons_2.png
 ├── Wine_clustering.png
 ├── Kmeans_clustering.png
